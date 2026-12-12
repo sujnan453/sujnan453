@@ -4,7 +4,7 @@
 
 *A passionate Frontend Developer and UI/UX Enthusiast from India*
 
-![Profile Views](https://komarev.com/ghpvc/?username=sujnan453&label=Profile%20Views&color=0e75b6&style=flat)
+<img src="https://visitor-badge.laobi.icu/badge?page_id=sujnan453.sujnan453&left_text=Visitors&left_color=161b22&left_text_color=ffffff&right_color=1f6feb&right_text_color=ffffff" alt="Visitors" />
 
 </div>
 
