@@ -4,7 +4,7 @@
 
 *A passionate Frontend Developer and UI/UX Enthusiast from India*
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=sujnan453.sujnan453&left_text=Visitors&left_color=161b22&left_text_color=ffffff&right_color=1f6feb&right_text_color=ffffff" alt="Visitors" />
+<img src="https://visitor-badge.laobi.icu/badge?page_id=sujnan453.sujnan453&left_text=Visitors&left_color=0d1117&left_text_color=ffffff&right_color=1f6feb&right_text_color=ffffff" alt="Visitors" />
 
 </div>
 
@@ -93,9 +93,9 @@ I'm a creative and detail-oriented developer focused on building modern, user-fr
 
 <div align="center">
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sujnan453&theme=dark)](https://github.com/sujnan453)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sujnan453&background=0D1117&border=30363D&stroke=1F6FEB&ring=1F6FEB&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E)](https://github.com/sujnan453)
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sujnan453&layout=compact&theme=dark)](https://github.com/sujnan453)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sujnan453&layout=compact&bg_color=0D1117&title_color=1F6FEB&text_color=C9D1D9&border_color=30363D&icon_color=58A6FF)](https://github.com/sujnan453)
 
 </div>
 
